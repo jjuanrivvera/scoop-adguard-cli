@@ -1,12 +1,12 @@
 {
-    "version": "0.5.9",
+    "version": "0.5.10",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/jjuanrivvera/adguard-cli/releases/download/v0.5.9/adguard-cli_0.5.9_windows_amd64.zip",
+            "url": "https://github.com/jjuanrivvera/adguard-cli/releases/download/v0.5.10/adguard-cli_0.5.10_windows_amd64.zip",
             "bin": [
                 "adguard-home.exe"
             ],
-            "hash": "c9b9231007c53673f26b005a0669854e1c091e856043da8d371de34419bd1c4f"
+            "hash": "336c353a483b819935b6da8f60af1596196c0b4f78a44072ea880ececaaa5068"
         }
     },
     "homepage": "https://github.com/jjuanrivvera/adguard-cli",
